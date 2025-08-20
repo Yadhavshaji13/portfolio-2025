@@ -1,0 +1,22 @@
+:root{
+    --blue: #432849ff
+}
+used to declare name to the color code
+
+to apply color
+
+> syntax
+  color: var(--text-secondary);
+
+
+linear gradient kodukaan background aan kodukkandath
+
+>syntax
+    background: var(--gradient-1);
+
+now background of text have the color
+to give color to text clipping is used
+
+>syntax
+ -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
